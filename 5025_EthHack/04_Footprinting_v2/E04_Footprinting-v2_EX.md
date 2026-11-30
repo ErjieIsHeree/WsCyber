@@ -6,8 +6,6 @@ __25 de noviembre de 2026__
 
 ## Cinco hechos
 
-
-
 ## Tres incertidumbres
 
 ## Dos comprobaciones posteriores
