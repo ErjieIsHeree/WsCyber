@@ -18,3 +18,4 @@
 2026-11-30T16:32:39-05:00 | timeout 20 whois informaticoadomicilio.com
 2026-11-30T16:32:39-05:00 | firefox --new-window https://www.informaticoadomicilio.com/
 2026-11-30T16:32:45-05:00 | firefox --new-tab https://www.informaticoadomicilio.com/contacto/
+2026-11-30T17:18:53-05:00 | curl -sS --connect-timeout 10 --max-time 20 -D evidencias/portada-cabeceras.txt -o evidencias/portada.html https://informaticoadomicilio.com/

@@ -1,9 +1,20 @@
-HTTP/2 301 
-content-type: text/plain; charset=utf-8
-date: Mon, 30 Nov 2026 21:32:39 GMT
-location: https://informaticoadomicilio.com/
+HTTP/2 200 
+accept-ranges: bytes
+age: 9149
+cache-control: public,max-age=0,must-revalidate
+cache-status: "Netlify Edge"; hit; ttl=31526851
+content-security-policy: default-src 'self'; script-src 'self' https://www.googletagmanager.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.supabase.co https://i.ytimg.com; media-src 'self' https://*.supabase.co; font-src 'self'; frame-src https://www.youtube-nocookie.com https://player.vimeo.com https://challenges.cloudflare.com https://www.google.com https://maps.google.com; connect-src 'self' https://*.supabase.co https://www.google-analytics.com https://*.nanosystems.it; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests
+content-type: text/html; charset=UTF-8
+cross-origin-opener-policy: same-origin
+date: Mon, 30 Nov 2026 22:18:54 GMT
+etag: "018626be94966e9a052c254a5eac3538-ssl"
+permissions-policy: geolocation=(), microphone=(), camera=(), payment=(), usb=(), interest-cohort=()
+referrer-policy: strict-origin-when-cross-origin
 server: Netlify
 strict-transport-security: max-age=31536000; includeSubDomains; preload
-x-nf-request-id: 01M8Q5ZJCEA44YYH4KZQ3FNVRQ
-content-length: 49
+vary: Accept-Encoding
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-nf-request-id: 01M8Q8M8DXGKQTB8V5R5RAENFY
+content-length: 90674
 
