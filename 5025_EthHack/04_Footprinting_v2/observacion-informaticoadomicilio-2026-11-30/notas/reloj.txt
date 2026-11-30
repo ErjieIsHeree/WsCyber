@@ -1,0 +1,7 @@
+               Local time: Mon 2026-11-30 16:32:37 EST
+           Universal time: Mon 2026-11-30 21:32:37 UTC
+                 RTC time: Mon 2026-11-30 21:32:37
+                Time zone: America/New_York (EST, -0500)
+System clock synchronized: yes
+              NTP service: active
+          RTC in local TZ: no

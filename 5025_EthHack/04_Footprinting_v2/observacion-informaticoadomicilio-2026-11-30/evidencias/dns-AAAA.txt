@@ -1,0 +1,21 @@
+
+; <<>> DiG 9.20.30-1-Debian <<>> +time=3 +tries=1 informaticoadomicilio.com AAAA
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 54798
+;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: b80c95edea2e2728010000006b0deb7543cbaf901bba2d8c (good)
+;; QUESTION SECTION:
+;informaticoadomicilio.com.	IN	AAAA
+
+;; AUTHORITY SECTION:
+informaticoadomicilio.com. 3600	IN	SOA	ns1.cdmon.net. hostmaster.informaticoadomicilio.com. 1 10800 3600 604800 3600
+
+;; Query time: 28 msec
+;; SERVER: 100.90.1.1#53(100.90.1.1) (UDP)
+;; WHEN: Mon Nov 30 16:32:38 EST 2026
+;; MSG SIZE  rcvd: 142
+

@@ -1,0 +1,11 @@
+Connecting to 75.2.60.5
+CONNECTION ESTABLISHED
+Protocol version: TLSv1.3
+Ciphersuite: TLS_AES_128_GCM_SHA256
+Peer certificate: CN=informaticoadomicilio.com
+Hash used: SHA256
+Signature type: ecdsa_secp256r1_sha256
+Verification: OK
+Verified peername: www.informaticoadomicilio.com
+Peer Temp Key: X25519, 253 bits
+DONE

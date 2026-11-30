@@ -1,0 +1,24 @@
+
+; <<>> DiG 9.20.30-1-Debian <<>> +time=3 +tries=1 informaticoadomicilio.com TXT
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 23807
+;; flags: qr rd ra; QUERY: 1, ANSWER: 4, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: 4b12071022cfda30010000006b0deb7623b84be158aded0e (good)
+;; QUESTION SECTION:
+;informaticoadomicilio.com.	IN	TXT
+
+;; ANSWER SECTION:
+informaticoadomicilio.com. 900	IN	TXT	"v=spf1 include:_spf.srv.cat ~all"
+informaticoadomicilio.com. 900	IN	TXT	"o7g41q07uT4QtKB776131DGo2czi5Wys4EdyufPew6s"
+informaticoadomicilio.com. 900	IN	TXT	"bd5MKJfGDWFCTP5_Sb3f-DpyHC0D7JjHCfOnVk7r30E"
+informaticoadomicilio.com. 900	IN	TXT	"google-site-verification=fufzpwBaJz7ujS97WDvsOb7ehksD2pPsyYmX7aT2S1Y"
+
+;; Query time: 24 msec
+;; SERVER: 100.90.1.1#53(100.90.1.1) (UDP)
+;; WHEN: Mon Nov 30 16:32:38 EST 2026
+;; MSG SIZE  rcvd: 320
+

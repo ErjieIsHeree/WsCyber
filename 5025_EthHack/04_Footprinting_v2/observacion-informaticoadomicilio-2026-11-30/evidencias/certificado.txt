@@ -1,0 +1,6 @@
+subject=CN=informaticoadomicilio.com
+issuer=C=US, O=Let's Encrypt, CN=YE1
+notBefore=Oct 30 07:03:46 2026 GMT
+notAfter=Jan 28 07:03:45 2027 GMT
+X509v3 Subject Alternative Name: 
+    DNS:informaticoadomicilio.com, DNS:www.informaticoadomicilio.com

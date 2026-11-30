@@ -1,0 +1,21 @@
+
+; <<>> DiG 9.20.30-1-Debian <<>> +time=3 +tries=1 _dmarc.informaticoadomicilio.com TXT
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 28491
+;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: 6b6716c623c93395010000006b0deb76bcf0740f87c3396f (good)
+;; QUESTION SECTION:
+;_dmarc.informaticoadomicilio.com. IN	TXT
+
+;; ANSWER SECTION:
+_dmarc.informaticoadomicilio.com. 900 IN TXT	"v=DMARC1; p=quarantine; aspf=s; adkim=r"
+
+;; Query time: 24 msec
+;; SERVER: 100.90.1.1#53(100.90.1.1) (UDP)
+;; WHEN: Mon Nov 30 16:32:38 EST 2026
+;; MSG SIZE  rcvd: 141
+

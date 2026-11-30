@@ -1,0 +1,31 @@
+
+; <<>> DiG 9.20.30-1-Debian <<>> +time=3 +tries=1 informaticoadomicilio.com NS
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 61068
+;; flags: qr rd ra; QUERY: 1, ANSWER: 5, AUTHORITY: 0, ADDITIONAL: 5
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: 1332c337e343be7a010000006b0deb76ec5d48421479a7ee (good)
+;; QUESTION SECTION:
+;informaticoadomicilio.com.	IN	NS
+
+;; ANSWER SECTION:
+informaticoadomicilio.com. 16917 IN	NS	ns5.cdmondns-01.com.
+informaticoadomicilio.com. 16917 IN	NS	ns1.cdmon.net.
+informaticoadomicilio.com. 16917 IN	NS	ns3.cdmon.net.
+informaticoadomicilio.com. 16917 IN	NS	ns2.cdmon.net.
+informaticoadomicilio.com. 16917 IN	NS	ns4.cdmondns-01.org.
+
+;; ADDITIONAL SECTION:
+ns1.cdmon.net.		18948	IN	A	35.189.106.232
+ns2.cdmon.net.		18883	IN	A	35.195.57.29
+ns4.cdmondns-01.org.	18883	IN	A	52.58.66.183
+ns5.cdmondns-01.com.	18883	IN	A	52.59.146.62
+
+;; Query time: 8 msec
+;; SERVER: 100.90.1.1#53(100.90.1.1) (UDP)
+;; WHEN: Mon Nov 30 16:32:38 EST 2026
+;; MSG SIZE  rcvd: 275
+

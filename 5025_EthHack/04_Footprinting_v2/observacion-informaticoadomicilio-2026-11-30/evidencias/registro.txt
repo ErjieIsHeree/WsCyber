@@ -1,0 +1,10 @@
+Creation Date: 2003-07-14T16:13:40Z
+DNSSEC: unsigned
+Domain Status: ok https://icann.org/epp#ok
+Name Server: ns1.cdmon.net
+Name Server: ns2.cdmon.net
+Name Server: ns3.cdmon.net
+Name Server: ns4.cdmondns-01.org
+Name Server: ns5.cdmondns-01.com
+Registrar: 10DENCEHISPAHARD, S.L
+Updated Date: 2015-03-19T23:22:45Z

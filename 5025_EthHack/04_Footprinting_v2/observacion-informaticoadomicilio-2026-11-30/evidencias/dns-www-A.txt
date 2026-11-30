@@ -1,0 +1,21 @@
+
+; <<>> DiG 9.20.30-1-Debian <<>> +time=3 +tries=1 www.informaticoadomicilio.com A
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 63721
+;; flags: qr rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: f9eff2375d9111c2010000006b0deb76b7370ecbc6a7fae7 (good)
+;; QUESTION SECTION:
+;www.informaticoadomicilio.com.	IN	A
+
+;; ANSWER SECTION:
+www.informaticoadomicilio.com. 900 IN	A	75.2.60.5
+
+;; Query time: 24 msec
+;; SERVER: 100.90.1.1#53(100.90.1.1) (UDP)
+;; WHEN: Mon Nov 30 16:32:38 EST 2026
+;; MSG SIZE  rcvd: 102
+
