@@ -3,7 +3,7 @@
 Repositorio de un curso de ciberseguridad (2026/27). El curso acaba de empezar y el temario irá creciendo.
 
 **Dónde está cada tema:** el número de tema del mapa es la carpeta `NN_*` dentro de su asignatura.
-Por ejemplo, Bastionado 3 → `5022_Bastionado/03_BASTIONADO/` y Hacking Ético 2 → `5025_EthHack/02_*/`.
+Por ejemplo, Bastionado 3 → `5022_Bastionado/03_*/` y Hacking Ético 2 → `5025_EthHack/02_*/`.
 Dentro suele haber apuntes (`*_Apuntes.pdf`), actividades (`*_Actividades.pdf`), la entrega del alumno (`*_EX.md`) y un `RA*.md` cuyo nombre indica el resultado de aprendizaje del tema.
 
 **Material y avisos:**
