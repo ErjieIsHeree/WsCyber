@@ -1,0 +1,22 @@
+# Nmap 7.991 scan initiated Thu Dec  3 12:26:48 2026 as: /usr/lib/nmap/nmap -n -p 21 --script ftp-anon,ftp-bounce,ftp-syst -oN 09_ftpEnum.txt 192.168.100.20
+Nmap scan report for 192.168.100.20
+Host is up (0.013s latency).
+
+PORT   STATE SERVICE
+21/tcp open  ftp
+|_ftp-anon: Anonymous FTP login allowed (FTP code 230)
+| ftp-syst: 
+|   STAT: 
+| FTP server status:
+|      Connected to 192.168.100.10
+|      Logged in as ftp
+|      TYPE: ASCII
+|      No session bandwidth limit
+|      Session timeout in seconds is 300
+|      Control connection is plain text
+|      Data connections will be plain text
+|      vsFTPd 2.3.4 - secure, fast, stable
+|_End of status
+MAC Address: 08:00:27:9F:55:F5 (Oracle VirtualBox virtual NIC)
+
+# Nmap done at Thu Dec  3 12:26:48 2026 -- 1 IP address (1 host up) scanned in 0.22 seconds
