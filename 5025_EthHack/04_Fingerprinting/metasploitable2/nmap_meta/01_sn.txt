@@ -1,4 +1,0 @@
-# Nmap 7.991 scan initiated Wed Dec  2 19:53:59 2026 as: /usr/lib/nmap/nmap --privileged -n -sn --disable-arp-ping -oG 01_sn.txt 192.168.100.0/24
-Host: 192.168.100.20 ()	Status: Up
-Host: 192.168.100.10 ()	Status: Up
-# Nmap done at Wed Dec  2 19:54:26 2026 -- 256 IP addresses (2 hosts up) scanned in 26.65 seconds
