@@ -35,7 +35,7 @@ Este archivo recoge solo temas y relaciones. Los detalles (apuntes, entregas, so
 ### 5021 Incidentes de Ciberseguridad — ciclo de vida del incidente
 1. Introducción y prevención (evento/alerta/incidente/brecha, CID): base común del curso.
 2. Prevención y concienciación (factor humano) ↔ IAM y credenciales (Bastionado 5).
-3. Taxonomía y clasificación (Kill Chain, ATT&CK, ransomware) ↔ reconocimiento, la fase 1 que practica el atacante (Hacking Ético 3, 4); modelado de amenazas (PPS).
+3. Taxonomía y clasificación (Kill Chain, ATT&CK, ransomware) ↔ reconocimiento, la fase 1 que practica el atacante (Hacking Ético 3, 4); modelado de amenazas (PPS); ataque a la cadena de suministro y SRI (PPS 3).
 4. Detección (IDS/IPS, SIEM, OSINT) ↔ monitorización (Bastionado 8); footprinting y fingerprinting (Hacking Ético 3, 4).
 5. Auditoría ↔ auditorías de hardening (Bastionado 3).
 6. Recogida de evidencias (volatilidad, custodia) ↔ metodología forense (Forense 1).
@@ -47,23 +47,25 @@ Este archivo recoge solo temas y relaciones. Los detalles (apuntes, entregas, so
 ### 5022 Bastionado de Redes y Sistemas — reducir la superficie de ataque
 1. Análisis de riesgos ↔ taxonomía (Incidentes 3); requisitos de seguridad (PPS).
 2. Arquitecturas de red seguras (segmentación, DMZ, Zero Trust) ↔ movimiento lateral (Hacking Ético).
-3. Hardening de SO Linux/Windows ↔ shell y escalada de privilegios (Hacking Ético 2); mínimos servicios frente al fingerprinting (Hacking Ético 4); auditoría (Incidentes 5).
-4. Bastionado de servicios (web, SSH, DNS, BBDD, correo) ↔ fundamentos web (PPS 1) y despliegue endurecido (PPS); servicios expuestos que revelan el footprinting y el fingerprinting (Hacking Ético 3, 4).
+3. Hardening de SO Linux/Windows ↔ shell y escalada de privilegios (Hacking Ético 2); mínimos servicios frente al fingerprinting (Hacking Ético 4); auditoría (Incidentes 5); mínimo privilegio y guías CCN-STIC aplicadas a contenedores (PPS 3).
+4. Bastionado de servicios (web, SSH, DNS, BBDD, correo) ↔ fundamentos web (PPS 1), casos de abuso que justifican límites y rate limiting (PPS 2), cabeceras CSP y SRI (PPS 3) y despliegue endurecido (PPS); servicios expuestos que revelan el footprinting y el fingerprinting (Hacking Ético 3, 4).
 5. IAM ↔ autenticación en aplicaciones (PPS); cracking de hashes (Hacking Ético 1); concienciación (Incidentes 2).
 6. WiFi y movilidad.
-7. Cloud y contenedores ↔ despliegue (PPS).
+7. Cloud y contenedores ↔ despliegue (PPS); contenedor endurecido como sandbox (PPS 3).
 8. Monitorización y logs ↔ detección/SIEM (Incidentes 4); materia prima de Forense (Forense 1).
-9. Parches y vulnerabilidades (CVE) ↔ mantenimiento (PPS); explotación (Hacking Ético).
+9. Parches y vulnerabilidades (CVE) ↔ mantenimiento (PPS); dependencias vulnerables (PPS 2); librerías externas verificadas con SRI (PPS 3); explotación (Hacking Ético).
 10. Respuesta y recuperación ↔ gestión y medidas (Incidentes 7, 8); evidencias (Forense 1).
 
 ### 5023 Puesta en Producción Segura (PPS) — seguridad en todo el ciclo de desarrollo (S-SDLC)
-1. Fundamentos de la programación web (HTTP, navegador, modelo de ejecución) ↔ servicios web (Bastionado 4); HTTP y certificados vistos desde fuera (Hacking Ético 3). Es el único tema con material por ahora.
+1. Fundamentos de la programación web (HTTP, navegador, modelo de ejecución) ↔ servicios web (Bastionado 4); HTTP y certificados vistos desde fuera (Hacking Ético 3).
+2. Pruebas de software y de seguridad (niveles, partición y valores límite, cobertura, casos de abuso; XSS y ReDoS convertidos en pruebas) ↔ técnicas ofensivas y caja negra (Hacking Ético 3, 4); límites de peticiones y rate limiting (Bastionado 4); límite de intentos (Bastionado 5); dependencias vulnerables (Bastionado 9); DoS y notificación de brechas (Incidentes 3).
+3. Seguridad de los lenguajes y entornos aislados (qué protege el lenguaje, mismo origen, iframe sandbox, CSP, SRI, niveles de aislamiento, contenedor endurecido, guías CCN-STIC) ↔ cabeceras de seguridad en servicios web (Bastionado 4); contenedores (Bastionado 7); mínimo privilegio (Bastionado 3); proveedor atacado y dependencias (Bastionado 9, Incidentes 3); escape de contenedores y escalada (Hacking Ético 2); CCN-STIC y ENS (Normativa).
 
 Fases del S-SDLC que estructuran el resto del módulo:
 - Requisitos ↔ análisis de riesgos (Bastionado 1).
 - Diseño / modelado de amenazas ↔ Kill Chain y ATT&CK (Incidentes 3).
 - Codificación segura ↔ vulnerabilidades web que explota Hacking Ético; almacenamiento de contraseñas (Hacking Ético 1, Bastionado 5).
-- Pruebas de seguridad ↔ técnicas ofensivas (Hacking Ético).
+- Pruebas de seguridad (PPS 2) ↔ técnicas ofensivas (Hacking Ético).
 - Despliegue endurecido ↔ hardening de servicios y cloud (Bastionado 4, 7).
 - Mantenimiento ↔ gestión de parches (Bastionado 9).
 
@@ -74,7 +76,7 @@ Los artefactos que deja un ataque (Hacking Ético 2) y los logs que configura Ba
 
 ### 5025 Hacking Ético — pensar como el atacante (retos CTF)
 1. Hashing y cracking de contraseñas ↔ credenciales/IAM (Bastionado 5); almacenamiento seguro (PPS).
-2. Linux y shell ↔ hardening de Linux (Bastionado 3); recogida de evidencias (Forense 1).
+2. Linux y shell ↔ hardening de Linux (Bastionado 3); recogida de evidencias (Forense 1); contenedores mal configurados como vía de escalada (PPS 3).
 3. Footprinting / reconocimiento ↔ Kill Chain y OSINT (Incidentes 3, 4); exposición de servicios (Bastionado 4); HTTP y certificados (PPS 1).
 4. Fingerprinting (escaneo activo con Nmap: puertos, servicios, versiones, SO) ↔ escaneos que detecta el IDS (Incidentes 3, 4); mínimos servicios y servicios expuestos (Bastionado 3, 4).
 
