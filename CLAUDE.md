@@ -53,17 +53,18 @@ Este archivo recoge solo temas y relaciones. Los detalles (apuntes, entregas, so
 6. WiFi y movilidad.
 7. Cloud y contenedores ↔ despliegue (PPS).
 8. Monitorización y logs ↔ detección/SIEM (Incidentes 4); materia prima de Forense (Forense 1).
-9. Parches y vulnerabilidades (CVE) ↔ mantenimiento (PPS); explotación (Hacking Ético).
+9. Parches y vulnerabilidades (CVE) ↔ mantenimiento (PPS); auditoría de dependencias (PPS 2); explotación (Hacking Ético).
 10. Respuesta y recuperación ↔ gestión y medidas (Incidentes 7, 8); evidencias (Forense 1).
 
 ### 5023 Puesta en Producción Segura (PPS) — seguridad en todo el ciclo de desarrollo (S-SDLC)
-1. Fundamentos de la programación web (HTTP, navegador, modelo de ejecución) ↔ servicios web (Bastionado 4); HTTP y certificados vistos desde fuera (Hacking Ético 3). Es el único tema con material por ahora.
+1. Fundamentos de la programación web (HTTP, navegador, modelo de ejecución) ↔ servicios web (Bastionado 4); HTTP y certificados vistos desde fuera (Hacking Ético 3).
+2. Pruebas de software y de seguridad (niveles, diseño de casos, cobertura, casos de abuso, ReDoS) ↔ técnicas ofensivas y cargas XSS/SQLi (Hacking Ético); dependencias vulnerables con `npm audit` (Bastionado 9); 401/403 y control de acceso (Bastionado 5); disponibilidad y CID (Incidentes 1).
 
 Fases del S-SDLC que estructuran el resto del módulo:
 - Requisitos ↔ análisis de riesgos (Bastionado 1).
 - Diseño / modelado de amenazas ↔ Kill Chain y ATT&CK (Incidentes 3).
 - Codificación segura ↔ vulnerabilidades web que explota Hacking Ético; almacenamiento de contraseñas (Hacking Ético 1, Bastionado 5).
-- Pruebas de seguridad ↔ técnicas ofensivas (Hacking Ético).
+- Pruebas de seguridad (PPS 2) ↔ técnicas ofensivas (Hacking Ético).
 - Despliegue endurecido ↔ hardening de servicios y cloud (Bastionado 4, 7).
 - Mantenimiento ↔ gestión de parches (Bastionado 9).
 
