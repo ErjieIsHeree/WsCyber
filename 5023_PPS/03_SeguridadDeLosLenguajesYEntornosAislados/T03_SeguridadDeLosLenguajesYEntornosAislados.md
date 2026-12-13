@@ -156,9 +156,11 @@ Content-Security-Policy: default-src 'self'; script-src 'self'; object-src 'none
 Si cargamos una librería desde un servidor externo, exigimos que su contenido coincida con una **huella (hash)** conocida:
 
 ```html
-<script src="https://cdn.example/lib.min.js"
-        integrity="sha384-oqVuAfXRKap7fdgcCY5uykM6+R9GqQ8K/uxy9rx7HNQlGYl1kPzQho1wx4JwY8wC"
-        crossorigin="anonymous"></script>
+<script
+    src="https://cdn.example/lib.min.js"
+    integrity="sha384-oqVuAfXRKap7fdgcCY5uykM6+R9GqQ8K/uxy9rx7HNQlGYl1kPzQho1wx4JwY8wC"
+    crossorigin="anonymous"
+></script>
 ```
 
 `Calculo la huella → la pongo en el HTML → el navegador descarga → recalcula → ¿coincide? Si no, lo bloquea`
@@ -272,8 +274,8 @@ Con dos servidores locales en los puertos 3000 y 3001, desde la consola del prim
 
 ```js
 fetch("http://localhost:3001/api/datos")
-  .then(r => r.json())
-  .catch(e => console.log("Bloqueado:", e.message));
+    .then(r => r.json())
+    .catch(e => console.log("Bloqueado:", e.message));
 ```
 
 El navegador bloquea la lectura (puerto distinto = otro origen) salvo que el segundo servidor lo autorice con una cabecera.
@@ -284,10 +286,14 @@ El navegador bloquea la lectura (puerto distinto = otro origen) salvo que el seg
 <!-- widget.html: hace de "contenido ajeno" -->
 <p id="log">Widget cargado.</p>
 <script>
-  const log = document.getElementById("log");
-  log.textContent += " Origen: " + window.origin + ".";
-  try { top.location = "http://localhost:3000/robado"; } // intenta llevarse la página
-  catch (e) { log.textContent += " El navegador ha rechazado el intento."; }
+    const log = document.getElementById("log");
+    log.textContent += " Origen: " + window.origin + ".";
+    try {
+        top.location = "http://localhost:3000/robado";
+    } catch (e) {
+        // intenta llevarse la página
+        log.textContent += " El navegador ha rechazado el intento.";
+    }
 </script>
 ```
 
@@ -298,11 +304,11 @@ Sin `sandbox` consigue redirigir la página principal. Con `sandbox="allow-scrip
 ```js
 // Antes de servir los ficheros
 app.use((peticion, respuesta, siguiente) => {
-  respuesta.setHeader(
-    "Content-Security-Policy",
-    "default-src 'self'; script-src 'self'; object-src 'none'; frame-ancestors 'none'"
-  );
-  siguiente();
+    respuesta.setHeader(
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; object-src 'none'; frame-ancestors 'none'",
+    );
+    siguiente();
 });
 ```
 
